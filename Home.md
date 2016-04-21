@@ -25,3 +25,4 @@ node-lua是一款基于lua实现的脚本和服务器引擎，它支持构建海
 
 ## 写在最后
 欢迎大家发现node-lua当中的bug，对node-lua提出更好的建议！
+联系邮箱：xdczju@sina.com qq:443231647
